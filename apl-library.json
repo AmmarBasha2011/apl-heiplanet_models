@@ -1,20 +1,20 @@
 {
-  "name": "heiplanet_models",
-  "package": "heiplanet-models",
-  "version": "1.0.0",
-  "title": "مكتبة heiplanet_models — مكتبة heiplanet_models للغة APL للغة APL",
-  "description": "مكتبة heiplanet_models للغة APL. كلمات عربية للغة APL تلف حزمة heiplanet_models.",
-  "entry": "heiplanet_models_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "heiplanet-models"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "heiplanet_models"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-heiplanet_models"
+ "name": "heiplanet_models",
+ "package": "heiplanet-models",
+ "version": "1.0.0",
+ "title": "مكتبة heiplanet_models للغة APL",
+ "description": "مكتبة heiplanet_models للغة APL. كلمات عربية للغة APL تلف حزمة heiplanet_models.",
+ "entry": "heiplanet_models_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "heiplanet-models"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "heiplanet_models"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-heiplanet_models"
 }
